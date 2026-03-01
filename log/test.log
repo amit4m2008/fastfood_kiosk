@@ -1,0 +1,444 @@
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Started POST "/api/v1/orders" for 127.0.0.1 at 2026-03-01 14:51:54 +0530
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Started POST "/api/v1/orders" for 127.0.0.1 at 2026-03-01 14:51:54 +0530
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Started POST "/api/v1/orders" for 127.0.0.1 at 2026-03-01 14:51:54 +0530
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Started POST "/api/v1/orders" for 127.0.0.1 at 2026-03-01 14:51:54 +0530
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}]}
+Completed 500 Internal Server Error in 10ms (ActiveRecord: 0.0ms | Allocations: 6264)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}]}
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms | Allocations: 1183)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}]}
+Completed 400 Bad Request in 4ms (Views: 0.1ms | ActiveRecord: 0.0ms | Allocations: 2554)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}]}
+Completed 400 Bad Request in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms | Allocations: 454)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}]}
+Completed 500 Internal Server Error in 3ms (ActiveRecord: 0.0ms | Allocations: 3082)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}]}
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms | Allocations: 1183)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}]}
+Completed 400 Bad Request in 2ms (Views: 0.1ms | ActiveRecord: 0.0ms | Allocations: 1315)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}]}
+Completed 400 Bad Request in 0ms (Views: 0.0ms | ActiveRecord: 0.0ms | Allocations: 454)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}]}
+Completed 500 Internal Server Error in 37516ms (ActiveRecord: 0.0ms | Allocations: 16343926)
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}]}
+Completed 500 Internal Server Error in 3ms (ActiveRecord: 0.0ms | Allocations: 3081)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}]}
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms | Allocations: 187)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}]}
+Completed 500 Internal Server Error in 24390ms (ActiveRecord: 0.0ms | Allocations: 183372)
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}]}
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms | Allocations: 383)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}]}
+Completed 500 Internal Server Error in 10624ms (ActiveRecord: 0.0ms | Allocations: 159470)
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}]}
+Completed 500 Internal Server Error in 0ms (ActiveRecord: 0.0ms | Allocations: 383)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}]}
+Completed 500 Internal Server Error in 49705ms (ActiveRecord: 0.0ms | Allocations: 214292)
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}]}
+Completed 500 Internal Server Error in 4ms (ActiveRecord: 0.0ms | Allocations: 3081)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}]}
+Completed 500 Internal Server Error in 3ms (ActiveRecord: 0.0ms | Allocations: 2805)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}]}
+Completed 400 Bad Request in 2ms (Views: 0.1ms | ActiveRecord: 0.0ms | Allocations: 1481)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}]}
+Completed 400 Bad Request in 2ms (Views: 0.1ms | ActiveRecord: 0.0ms | Allocations: 1479)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}]}
+Completed 400 Bad Request in 2ms (Views: 0.1ms | ActiveRecord: 0.0ms | Allocations: 1659)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}]}
+Completed 400 Bad Request in 66498ms (Views: 0.4ms | ActiveRecord: 0.0ms | Allocations: 296004)
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}]}
+Completed 400 Bad Request in 2ms (Views: 0.1ms | ActiveRecord: 0.0ms | Allocations: 1718)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}]}
+Completed 400 Bad Request in 54471ms (Views: 0.4ms | ActiveRecord: 0.0ms | Allocations: 182195)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}]}
+Completed 201 Created in 8610ms (Views: 0.5ms | ActiveRecord: 0.0ms | Allocations: 166521)
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}]}
+Completed 201 Created in 2ms (Views: 0.1ms | ActiveRecord: 0.0ms | Allocations: 1776)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}]}
+Completed 201 Created in 1ms (Views: 0.1ms | ActiveRecord: 0.0ms | Allocations: 1560)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}]}
+Completed 201 Created in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms | Allocations: 452)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}]}
+Completed 400 Bad Request in 0ms (Views: 0.0ms | ActiveRecord: 0.0ms | Allocations: 555)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}]}
+Completed 400 Bad Request in 0ms (Views: 0.0ms | ActiveRecord: 0.0ms | Allocations: 454)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}, {"item_id"=>"3", "qty"=>"1"}]}
+Completed 201 Created in 2ms (Views: 0.1ms | ActiveRecord: 0.0ms | Allocations: 1619)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}, {"item_id"=>"3", "qty"=>"1"}]}
+Completed 201 Created in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms | Allocations: 511)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}, {"item_id"=>"3", "qty"=>"1"}]}
+Completed 400 Bad Request in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms | Allocations: 598)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}, {"item_id"=>"3", "qty"=>"1"}]}
+Completed 400 Bad Request in 0ms (Views: 0.0ms | ActiveRecord: 0.0ms | Allocations: 497)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}, {"item_id"=>"3", "qty"=>"1"}]}
+Completed 201 Created in 2ms (Views: 0.1ms | ActiveRecord: 0.0ms | Allocations: 1619)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}, {"item_id"=>"3", "qty"=>"1"}]}
+Completed 201 Created in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms | Allocations: 512)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}, {"item_id"=>"3", "qty"=>"1"}]}
+Completed 400 Bad Request in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms | Allocations: 599)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}, {"item_id"=>"3", "qty"=>"1"}]}
+Completed 400 Bad Request in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms | Allocations: 497)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}, {"item_id"=>"3", "qty"=>"1"}]}
+Completed 201 Created in 1ms (Views: 0.1ms | ActiveRecord: 0.0ms | Allocations: 1618)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}, {"item_id"=>"3", "qty"=>"1"}]}
+Completed 201 Created in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms | Allocations: 511)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}, {"item_id"=>"3", "qty"=>"1"}]}
+Completed 400 Bad Request in 0ms (Views: 0.0ms | ActiveRecord: 0.0ms | Allocations: 599)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}, {"item_id"=>"3", "qty"=>"1"}]}
+Completed 400 Bad Request in 0ms (Views: 0.0ms | ActiveRecord: 0.0ms | Allocations: 497)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}, {"item_id"=>"3", "qty"=>"1"}]}
+Completed 201 Created in 3ms (Views: 0.2ms | ActiveRecord: 0.0ms | Allocations: 1836)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}, {"item_id"=>"3", "qty"=>"1"}]}
+Completed 201 Created in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms | Allocations: 511)
+  [1m[36mTRANSACTION (0.2ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}, {"item_id"=>"3", "qty"=>"1"}]}
+Completed 400 Bad Request in 1ms (Views: 0.1ms | ActiveRecord: 0.0ms | Allocations: 599)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}, {"item_id"=>"3", "qty"=>"1"}]}
+Completed 400 Bad Request in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms | Allocations: 497)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}, {"item_id"=>"3", "qty"=>"1"}]}
+Completed 201 Created in 2ms (Views: 0.1ms | ActiveRecord: 0.0ms | Allocations: 1618)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}, {"item_id"=>"3", "qty"=>"1"}]}
+Completed 201 Created in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms | Allocations: 512)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}, {"item_id"=>"3", "qty"=>"1"}]}
+Completed 201 Created in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms | Allocations: 510)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}, {"item_id"=>"3", "qty"=>"1"}]}
+Completed 201 Created in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms | Allocations: 510)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}, {"item_id"=>"3", "qty"=>"1"}]}
+Completed 201 Created in 1ms (Views: 0.2ms | ActiveRecord: 0.0ms | Allocations: 1619)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}, {"item_id"=>"3", "qty"=>"1"}]}
+Completed 201 Created in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms | Allocations: 512)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+Completed 400 Bad Request in 1ms (Views: 0.3ms | ActiveRecord: 0.0ms | Allocations: 243)
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}, {"item_id"=>"3", "qty"=>"1"}]}
+Completed 201 Created in 1ms (Views: 0.2ms | ActiveRecord: 0.0ms | Allocations: 1618)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}, {"item_id"=>"3", "qty"=>"1"}]}
+Completed 201 Created in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms | Allocations: 512)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"-5"}, {"item_id"=>"2", "qty"=>"1"}, {"item_id"=>"3", "qty"=>"1"}]}
+Completed 400 Bad Request in 0ms (Views: 0.2ms | ActiveRecord: 0.0ms | Allocations: 396)
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}, {"item_id"=>"3", "qty"=>"1"}]}
+Completed 201 Created in 1ms (Views: 0.1ms | ActiveRecord: 0.0ms | Allocations: 1619)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}, {"item_id"=>"3", "qty"=>"1"}]}
+Completed 201 Created in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms | Allocations: 511)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"-5"}, {"item_id"=>"2", "qty"=>"1"}, {"item_id"=>"3", "qty"=>"1"}]}
+Completed 400 Bad Request in 0ms (Views: 0.0ms | ActiveRecord: 0.0ms | Allocations: 395)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}, {"item_id"=>"3", "qty"=>"1"}]}
+Completed 201 Created in 1ms (Views: 0.1ms | ActiveRecord: 0.0ms | Allocations: 1621)
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"-5"}, {"item_id"=>"2", "qty"=>"1"}, {"item_id"=>"3", "qty"=>"1"}]}
+Completed 400 Bad Request in 0ms (Views: 0.1ms | ActiveRecord: 0.0ms | Allocations: 397)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"2"}, {"item_id"=>"2", "qty"=>"1"}, {"item_id"=>"3", "qty"=>"1"}]}
+Completed 201 Created in 1ms (Views: 0.1ms | ActiveRecord: 0.0ms | Allocations: 1621)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[36mbegin transaction[0m
+Processing by Api::V1::OrdersController#create as HTML
+  Parameters: {"items"=>[{"item_id"=>"1", "qty"=>"-5"}, {"item_id"=>"2", "qty"=>"1"}, {"item_id"=>"3", "qty"=>"1"}]}
+Completed 400 Bad Request in 0ms (Views: 0.0ms | ActiveRecord: 0.0ms | Allocations: 396)
+  [1m[36mTRANSACTION (0.0ms)[0m  [1m[31mrollback transaction[0m

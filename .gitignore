@@ -1,0 +1,48 @@
+# Ignore bundler config
+/.bundle
+
+# Ignore the default SQLite database and its journals
+/db/*.sqlite3
+/db/*.sqlite3-*
+/db/*.sqlite3-journal
+
+# Ignore all logfiles and tempfiles, but keep the directories
+/log/*
+/tmp/*
+!/log/.keep
+!/tmp/.keep
+
+# Ignore pidfiles, but keep the directory
+/tmp/pids/*
+!/tmp/pids/
+!/tmp/pids/.keep
+
+# Ignore uploaded files in development (if using Active Storage)
+/storage/*
+!/storage/.keep
+/tmp/storage/*
+!/tmp/storage/
+!/tmp/storage/.keep
+
+# Ignore master key and credentials (essential for security)
+/config/master.key
+/config/credentials/*.enc
+
+# Ignore Node module files (if using a frontend build system like Webpacker/Vite with Node)
+/node_modules
+
+# Ignore generated assets/packs
+/public/assets
+/public/packs
+/public/packs-test
+
+# Ignore yarn files
+/yarn-error.log
+yarn-debug.log*
+.yarn-integrity
+
+# Ignore specific IDE/OS specific files (add as needed for your environment, e.g., VS Code, RubyMine)
+.DS_Store
+.byebug_history
+.idea/ # For RubyMine/IntelliJ
+.vscode/ # For VS Code
